@@ -1,7 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 :root {
-  --fundo: rgb(208, 237, 255);  
+    --fundo: rgb(208, 237, 255);  
+    --descricao: rgb(255, 184, 52);
 }
 
 * {
@@ -45,6 +46,42 @@ header > nav > ul {
     list-style: none;
 }
 
+li.selected::after {
+    content: '';
+    display: block;
+    transform: scaleX(1);
+    height: 2px;
+    background-color: coral;
+    animation: sublinhar 0.3s ease-out;
+}
+
+@keyframes sublinhar {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+    }
+}
+
+li.ultimoLink::after {
+    content: '';
+    display: block;
+    transform: scaleX(0);
+    height: 2px;
+    background-color: coral;
+    animation: desublinhado 0.3s ease-out;
+}
+
+@keyframes desublinhado {
+    from {
+        transform: scaleX(1);
+    }
+    to {
+        transform: scaleX(0);
+    }
+}
+
 li > a {
     text-decoration: none;
     color: coral;
@@ -67,11 +104,35 @@ main {
     align-items: center;
 }
 
-article {
-    max-width: 80vw;
+div.titulo {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 0.5rem;
+}
+
+div.titulo > p.descricao {
+    color: var(--descricao);
+    font-weight: bold;
+}
+
+section.main-content, article {
+    background-color: rgba(255, 255, 255, 0.215);
     border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
     box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
-    padding: 1rem;
+    max-width: 80vw;
+    text-align: justify;
+}
+
+article {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 0.5rem;
+}
+
+h1 {
+    color: coral;
+    font-size: 3rem;
 }
 
 h1, h2 {
@@ -82,7 +143,14 @@ h2 {
     color: cornflowerblue;
 }
 
-h1 {
-    color: coral;
-    font-size: 3rem;
+h3 {
+    color: green;
+}
+
+h4 {
+    color: purple;
+}
+
+h5 {
+    color: darkblue;
 }

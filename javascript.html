@@ -6,25 +6,45 @@
     <link rel="stylesheet" href="estilos/style.css">
     <!-- <link rel="stylesheet" href="estilos/javascript.css"> -->
     <title>Digital Garden</title>
+    <script src="scripts/index.js"defer></script>
 </head>
 <body class="javascript">
     <header>
         <nav>
             <ul>
                 <li><a href="index.html">Início</a></li>
-                <li><a href="javascript.html">JavaScript</a></li>
+                <li class="selected"><a href="javascript.html">JavaScript</a></li>
             </ul>
         </nav>
     </header>
     <main>
         <div class="titulo">
             <h1>JavaScript</h1>
+            <p class="descricao">JavaScript é uma linguagem de programação muito utiizada no desenvolvimento web.</p>
         </div>
         <article>
             <h2>Operadores</h2>
-            <p>Quando existem <strong>&&</strong> (operador de adição) e <strong>||</strong> (operador de disjunção), a ordem é sempre o <strong>&&</strong> vindo primeiro.</p>
-            <h2>Operador ternário</h2>
-            <p>A sintaxe do operador ternário é: <strong> <code>condição ? true : false</code></strong></p>
+            <h3>Operadores lógicos</h3>
+            <h4>Ordem de avaliação</h4>
+            <p>A ordem dos operadores <strong>&&</strong> (operador de adição) e <strong>||</strong> (operador de disjunção) é <strong>&&</strong> vindo primeiro.</p>
+            <h4>Operador ternário</h4>
+            <h5>Syntaxe</h5>
+            <p><strong><code>condição ? true : false</code></strong></p>
+        </article>
+
+        <article>
+            <h2>DOM</h2>
+            <p>O DOM (Document Object Model) é um modelo de objetos para documentos. O conjunto de objetos dá acesso aos elementos internos do website.</p>
+            <h3>Árvore DOM</h3>
+            <p>A árvore DOM representa a estrutura do documento HTML como um conjunto de objetos relacionados.</p>
+            <p>Ex: window -> document -> body -> paragraph</p>
+            <p>Dentro de window (a raíz da árvore) existem outros objetos, como history, location, etc.</p>
+        </article>
+
+        <article>
+            <h2>Closest()</h2>
+            <p>O método <strong>closest()</strong> procura o elemento mais próximo que corresponde a um seletor CSS.</p>
+            <p>Ele começa pelo próprio elemento e, se ele não corresponder ao seletor, vai subindo pelos elementos pais até encontrar um compatível.</p>
         </article>
     </main>
 </body>
